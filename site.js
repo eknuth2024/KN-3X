@@ -72,7 +72,7 @@
 (()=>{
  const select=document.getElementById('handyman-service-select');
  if(!select)return;
- const labels={"tv":{"en":"TV Wall Mount Installation","es":"Instalación de soportes de pared para televisores"},"doors":{"en":"Doors & Cabinet Adjustments","es":"Ajustes de puertas y gabinetes"},"furniture":{"en":"Furniture Assembly","es":"Armado de muebles"},"mounting":{"en":"Shelves, Curtains & Wall Accessories","es":"Repisas, cortinas y accesorios de pared"},"drywall":{"en":"Drywall Patches & Paint Touch-ups","es":"Parches de drywall y retoques de pintura"},"caulk":{"en":"Caulking & Weatherstripping","es":"Sellado de juntas y burletes"},"other":{"en":"Home Repair Checklist & More","es":"Lista de reparaciones del hogar y más"}};
+ const labels={"ceiling_lights":{"en":"Ceiling Light Fixture Installation","es":"Instalación de lámparas de techo"},"wifi_router":{"en":"Wi-Fi Router Installation & Setup","es":"Instalación y configuración de routers Wi-Fi"},"tv":{"en":"TV Wall Mount Installation","es":"Instalación de soportes de pared para televisores"},"doors":{"en":"Doors & Cabinet Adjustments","es":"Ajustes de puertas y gabinetes"},"furniture":{"en":"Furniture Assembly","es":"Armado de muebles"},"mounting":{"en":"Shelves, Curtains & Wall Accessories","es":"Repisas, cortinas y accesorios de pared"},"drywall":{"en":"Drywall Patches & Paint Touch-ups","es":"Parches de drywall y retoques de pintura"},"caulk":{"en":"Caulking & Weatherstripping","es":"Sellado de juntas y burletes"},"other":{"en":"Home Repair Checklist & More","es":"Lista de reparaciones del hogar y más"}};
  const sms=document.querySelector('.hero-handyman-sms');
  function refresh(){
   const es=document.documentElement.lang==='es';
