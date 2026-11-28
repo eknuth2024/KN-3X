@@ -610,3 +610,26 @@ body > footer [class*="border-brand-border"] { border-color:#929dac; }
 @media(max-width:359px){
  #main-content #home .hero-handyman-selection h2{font-size:18px}
 }
+
+/* Shared vivid contact colors; compact mobile estimate row. */
+#main-content #home .hero-handyman-sms{background:#087df0;border:1px solid #8fc8ff}
+#main-content #home .hero-handyman-call{background:#10b956;border:1px solid #85e6a9}
+@media(max-width:767px){
+ #main-content #home .hero-request-panels{grid-auto-rows:auto}
+ #main-content #home .hero-request-panels > .hero-search-panel{min-height:84px;padding:10px}
+ #main-content #home .hero-request-panels .hero-search-panel form{grid-template-columns:minmax(0,1fr) 68px 118px;gap:6px;align-items:end}
+ #main-content #home .hero-request-panels .hero-search-panel form > div,
+ #main-content #home .hero-request-panels .hero-search-panel form > div:first-child{grid-column:auto;min-width:0}
+ #main-content #home .hero-search-panel label{padding-left:0;padding-right:0;font-size:9px;white-space:nowrap}
+ #main-content #home .hero-search-panel form > div > .flex{padding-left:0;padding-right:0}
+ #main-content #home .hero-search-panel form > div > .flex > i{display:none}
+ #main-content #home .hero-search-panel #hero-service-select{width:100%;min-width:0;padding-left:7px;padding-right:4px}
+ #main-content #home .hero-search-panel #hero-zip{width:100%;min-width:0;text-align:center;padding-left:5px;padding-right:5px;font-size:16px}
+ #main-content #home .hero-request-panels .hero-search-panel button[type="submit"]{padding:0 5px;font-size:11px;white-space:nowrap}
+ #main-content #home .hero-request-panels .hero-search-panel button[type="submit"] i{display:none}
+}
+@media(max-width:359px){
+ #main-content #home .hero-request-panels .hero-search-panel form{grid-template-columns:minmax(0,1fr) 62px 104px}
+ #main-content #home .hero-request-panels .hero-search-panel button[type="submit"]{font-size:10px}
+ #main-content #home .hero-search-panel label{font-size:8px}
+}
