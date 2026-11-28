@@ -636,5 +636,5 @@ body > footer [class*="border-brand-border"] { border-color:#929dac; }
 
 /* Dark Safari backdrop for top/bottom browser chrome and safe-area exposure. */
 @media(max-width:1023px){
- html,html body[class]{background-color:#191d23}
+ html,html body[class]{background-color:#0e1116}
 }
