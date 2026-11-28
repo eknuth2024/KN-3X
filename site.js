@@ -86,3 +86,8 @@
  new MutationObserver(refresh).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
  refresh();
 })();
+
+// Compact language bar only on Android; iPhone safe-area layout is unchanged.
+if (/Android/i.test(navigator.userAgent) || navigator.userAgentData?.platform === 'Android') {
+ document.documentElement.classList.add('android-device');
+}

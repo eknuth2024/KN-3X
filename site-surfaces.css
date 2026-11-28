@@ -638,3 +638,11 @@ body > footer [class*="border-brand-border"] { border-color:#929dac; }
 @media(max-width:1023px){
  html,html body[class]{background-color:#0e1116}
 }
+
+/* Android-only compact language strip. */
+@media(max-width:767px){
+ html.android-device #contact-language-bar{padding-top:2px;padding-bottom:2px}
+ html.android-device #contact-language-bar .contact-language-layout,
+ html.android-device #contact-language-bar .contact-language-links{gap:0 8px;align-items:center}
+ html.android-device #contact-language-bar #language-select{height:36px;min-height:36px;padding-top:0;padding-bottom:0}
+}
