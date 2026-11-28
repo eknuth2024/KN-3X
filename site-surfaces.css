@@ -633,3 +633,8 @@ body > footer [class*="border-brand-border"] { border-color:#929dac; }
  #main-content #home .hero-request-panels .hero-search-panel button[type="submit"]{font-size:10px}
  #main-content #home .hero-search-panel label{font-size:8px}
 }
+
+/* Dark Safari backdrop for top/bottom browser chrome and safe-area exposure. */
+@media(max-width:1023px){
+ html,html body[class]{background-color:#191d23}
+}
