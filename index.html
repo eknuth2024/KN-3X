@@ -275,7 +275,13 @@
 </style><style>
 #estimateModal,#estimateModal > div {scrollbar-width:none;-ms-overflow-style:none;}
 #estimateModal::-webkit-scrollbar,#estimateModal > div::-webkit-scrollbar {display:none;width:0;height:0;}
-</style><style>@media(min-width:768px){#main-content #home .hero-search-panel form>div:nth-child(2)>.flex{padding-left:0;padding-right:0}#main-content #home .hero-search-panel form>div:nth-child(2)>label{padding-left:0;padding-right:0;font-size:9px;white-space:nowrap}#main-content #home .hero-search-panel #hero-zip{width:100%;min-width:0}}</style><style>@media(max-width:767px){#main-content #home #handyman-service-select{font-size:12px;font-weight:500;font-family:Inter,sans-serif}}</style></head>
+</style><style>@media(min-width:768px){#main-content #home .hero-search-panel form>div:nth-child(2)>.flex{padding-left:0;padding-right:0}#main-content #home .hero-search-panel form>div:nth-child(2)>label{padding-left:0;padding-right:0;font-size:9px;white-space:nowrap}#main-content #home .hero-search-panel #hero-zip{width:100%;min-width:0}}</style><style>@media(max-width:767px){#main-content #home #handyman-service-select{font-size:12px;font-weight:500;font-family:Inter,sans-serif}}</style><style>
+/* Subtle white divider centered in the gap between request cards. */
+#main-content #home .hero-request-panels{position:relative}
+#main-content #home .hero-request-panels>.hero-handyman-panel{position:relative}
+#main-content #home .hero-request-panels>.hero-handyman-panel::before{content:"";position:absolute;pointer-events:none;left:-8px;top:8px;bottom:8px;width:1px;background:rgba(255,255,255,.8)}
+@media(max-width:767px){#main-content #home .hero-request-panels>.hero-handyman-panel::before{left:8px;right:8px;top:-7px;bottom:auto;width:auto;height:1px}}
+</style></head>
 <body class="bg-[#0B0D10] text-gray-200 font-sans antialiased selection:bg-[#FF5E00] selection:text-white">
 
   <!-- TOP BAR: CONTACT & REGION (COMPACTO EN MÓVIL) -->
